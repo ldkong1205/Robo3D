@@ -72,6 +72,28 @@ Visit our [project page](https://ldkong.com/Robo3D) to explore more examples. :o
 
 
 
+### :books: Citation
+If you find this work helpful, please kindly consider citing our paper:
+
+```bibtex
+@inproceedings{kong2023robo3d,
+    author    = {Lingdong Kong and Youquan Liu and Xin Li and Runnan Chen and Wenwei Zhang and Jiawei Ren and Liang Pan and Kai Chen and Ziwei Liu},
+    title     = {{Robo3D}: Towards Robust and Reliable {3D} Perception against Corruptions},
+    booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
+    pages     = {19994-20006},
+    year      = {2023}
+}
+```
+```bibtex
+@misc{kong2023robo3d_benchmark,
+    title     = {The Robo3D Benchmark for Robust and Reliable 3D Perception},
+    author    = {Lingdong Kong and Youquan Liu and Xin Li and Runnan Chen and Wenwei Zhang and Jiawei Ren and Liang Pan and Kai Chen and Ziwei Liu},
+    howpublished = {\url{https://github.com/ldkong1205/Robo3D}},
+    year      = {2023},
+}
+```
+
+
 ## Updates
 
 - \[2024.05\] - Check out the technical report of this competition: [The RoboDrive Challenge: Drive Anytime Anywhere in Any Condition](https://arxiv.org/abs/2405.08816) :blue_car:.
@@ -377,30 +399,7 @@ You can manage to create your own "Robo3D" corruption sets on other LiDAR-based 
 - [x] Add scripts for creating common corruptions.
 - [x] Add download links for corruption sets.
 - [x] Add evaluation scripts on corruption sets.
-- [ ] Release checkpoints.
-- [ ] ...
 
-
-## Citation
-If you find this work helpful, please kindly consider citing our paper:
-
-```bibtex
-@inproceedings{kong2023robo3d,
-    author = {Lingdong Kong and Youquan Liu and Xin Li and Runnan Chen and Wenwei Zhang and Jiawei Ren and Liang Pan and Kai Chen and Ziwei Liu},
-    title = {Robo3D: Towards Robust and Reliable 3D Perception against Corruptions},
-    booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
-    pages = {19994--20006},
-    year = {2023},
-}
-```
-```bibtex
-@misc{kong2023robo3d_benchmark,
-  title = {The Robo3D Benchmark for Robust and Reliable 3D Perception},
-  author = {Lingdong Kong and Youquan Liu and Xin Li and Runnan Chen and Wenwei Zhang and Jiawei Ren and Liang Pan and Kai Chen and Ziwei Liu},
-  howpublished = {\url{https://github.com/ldkong1205/Robo3D}},
-  year = {2023},
-}
-```
 
 
 ## License
